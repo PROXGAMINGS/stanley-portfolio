@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Stanley, a Computer Science student interested in software development and cybersecurity.">
+<title>Stanley | Developer Portfolio</title>
+<style>
+:root{--ink:#172033;--muted:#5c667a;--blue:#2457d6;--pale:#eef3ff;--line:#e4e9f2;--white:#fff;--bg:#f8faff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:850;letter-spacing:-.04em;font-size:1.25rem}.brand span{color:var(--blue)}
+.links{display:flex;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--blue)}
+.hero{padding:104px 0 88px;background:radial-gradient(ellipse at 85% 20%,#e2eaff 0,transparent 36%),linear-gradient(180deg,#fff,#f8faff)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-weight:750;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:#36ad78;box-shadow:0 0 0 5px #36ad781a}
+h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.04;letter-spacing:-.065em;margin:20px 0;max-width:850px}
+h1 em{font-style:normal;color:var(--blue)}.lead{max-width:690px;color:var(--muted);font-size:1.12rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:700;border:1px solid var(--line);background:#fff}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 9px 22px #2457d626}
+.meta{display:flex;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:.9rem;margin-top:36px}
+section{padding:78px 0}.section-top{margin-bottom:30px}.kicker{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.045em;margin:8px 0 12px}.sub{color:var(--muted);max-width:680px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px;box-shadow:0 8px 30px #1b2b4b08}
+.card h3{margin:0 0 8px;font-size:1.12rem;letter-spacing:-.02em}.card p{color:var(--muted);margin:0 0 14px}.tagline{font-size:.83rem;color:var(--blue);font-weight:750}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:start}.about-copy{font-size:1.05rem;color:var(--muted)}
+.skill-list{display:grid;gap:14px}.skill{padding:17px 19px;background:#fff;border:1px solid var(--line);border-radius:13px}.skill b{display:block;margin-bottom:4px}.skill span{color:var(--muted);font-size:.94rem}
+.timeline{display:grid;gap:16px}.timeline .card{border-left:4px solid var(--blue)}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{display:flex;flex-direction:column;min-height:230px}.project .tagline{margin-top:auto;padding-top:15px}
+.callout{background:#172033;color:#fff;border-radius:22px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:24px}.callout p{color:#c7d0e1;max-width:610px;margin-bottom:0}.callout .btn{white-space:nowrap}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(max-width:760px){.links{gap:12px;font-size:.82rem}.hero{padding:76px 0 66px}.grid,.about-grid,.project-grid{grid-template-columns:1fr}.callout{align-items:flex-start;flex-direction:column}section{padding:60px 0}}
+@media(max-width:500px){nav{align-items:flex-start;flex-direction:column;padding:14px 0}.links{gap:14px}.wrap{width:min(100% - 30px,1100px)}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home">S<span>.</span></a><div class="links">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow"><span class="dot"></span> Open to learning and opportunities</div>
+<h1>Building useful things.<br><em>Learning every day.</em></h1>
+<p class="lead">I'm Stanley — a final-year Computer Science student interested in software development, practical problem-solving, and cybersecurity.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work&nbsp; ↗</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="meta"><span>Hallmark University</span><span>Computer Science</span><span>Nigeria</span></div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-top"><div class="kicker">A little about me</div><h2>Curious by nature.<br>Practical by choice.</h2></div>
+<div class="about-grid"><div class="about-copy"><p>I am a final-year Computer Science student at Hallmark University, building practical experience in software development and cybersecurity. I enjoy turning ideas into useful applications, learning how systems work, and improving through hands-on projects.</p><p>My learning journey has included Python programming, PHP and MySQL web development, UI design with Figma, API integration, file handling, object-oriented programming, and introductory cybersecurity practice. I value clear problem-solving, steady learning, documentation, and building solutions that address real needs.</p></div>
+<div class="card"><div class="kicker">What I’m focused on</div><h3>Growing as a technologist</h3><p>Strengthening my development fundamentals, building complete applications, and expanding my understanding of secure systems.</p><p class="tagline">SOFTWARE • SECURITY • CONTINUOUS LEARNING</p></div></div></div></section>
+<section id="skills" style="background:#f0f4fb"><div class="wrap"><div class="section-top"><div class="kicker">Capabilities</div><h2>Tools and areas I’m developing</h2><p class="sub">A snapshot of technologies and concepts I have studied or used in training and projects.</p></div>
+<div class="grid">
+<div class="skill"><b>Programming & development</b><span>Python, PHP, HTML, CSS, JavaScript fundamentals</span></div>
+<div class="skill"><b>Databases & tools</b><span>MySQL, phpMyAdmin, XAMPP, VS Code, Git and GitHub</span></div>
+<div class="skill"><b>Design & concepts</b><span>Figma, APIs, object-oriented programming, file handling, exception handling</span></div>
+<div class="skill"><b>Cybersecurity exposure</b><span>Nmap, WHOIS, introductory vulnerability assessment, troubleshooting, malware testing in a learning environment</span></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-top"><div class="kicker">Selected work</div><h2>Projects & practice</h2><p class="sub">A mix of academic development, training projects, and practical exercises.</p></div>
+<div class="project-grid">
+<div class="card project"><div class="kicker">Final-year project · In progress</div><h3>Smart Waste Management System</h3><p>A software-based waste-management solution designed around a simulated environment rather than physical IoT sensors. Work includes requirements, system design, MySQL database planning, and implementation of a management workflow.</p><div class="tagline">PHP · MySQL · HTML/CSS · JavaScript</div></div>
+<div class="card project"><div class="kicker">Python project</div><h3>Weather Forecast & Analysis App</h3><p>A weather-focused application developed during training, exploring weather data and presenting useful forecast information.</p><div class="tagline">Python · APIs</div></div>
+<div class="card project"><div class="kicker">Python project</div><h3>Ultimate Calculator</h3><p>A virtual calculator project used to practise Python programming, application logic, and handling user input.</p><div class="tagline">Python</div></div>
+<div class="card project"><div class="kicker">Training assignment</div><h3>Esusu Thrift Tracker</h3><p>An assignment exploring how thrift contributions and related activity can be recorded and organized in an application.</p><div class="tagline">Python · Application logic</div></div>
+<div class="card project"><div class="kicker">Training assignment</div><h3>Mission Control: Pre-Launch Safety Checks</h3><p>A task focused on structuring and checking pre-launch safety information through a software workflow.</p><div class="tagline">Python · Validation</div></div>
+<div class="card project"><div class="kicker">Training assignment</div><h3>Event Planner System</h3><p>A project exploring how event information and planning tasks can be organized in a simple application.</p><div class="tagline">Python · Data organization</div></div>
+</div></div></section>
+<section id="experience" style="background:#f0f4fb"><div class="wrap"><div class="section-top"><div class="kicker">Learning & experience</div><h2>Training that shaped my path</h2></div>
+<div class="timeline">
+<div class="card"><div class="kicker">3-month training placement</div><h3>NITDA — National Centre for Artificial Intelligence and Robotics (NCAIR)</h3><p>Training exposure in Python (beginner and advanced topics), Figma web design, file handling, error and exception management, object-oriented programming, and APIs. Completed practical projects and assignments, including a weather application and calculator.</p></div>
+<div class="card"><div class="kicker">2 months, 3 weeks, 3 days</div><h3>Paritie Enterprise Hub — Cybersecurity</h3><p>Exposure to cybersecurity concepts and practical tasks including Nmap and WHOIS reconnaissance, introductory vulnerability testing, system troubleshooting, malware testing, security awareness, and technical documentation.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="callout"><div><div class="kicker" style="color:#a9c0ff">Let’s connect</div><h2>Have a project or opportunity?</h2><p>I’m interested in learning, collaborating, and contributing to meaningful technology projects. Add your preferred contact details and professional links before publishing this portfolio.</p></div><a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me&nbsp; ↗</a></div>
+<p class="sub" style="margin-top:18px;font-size:.88rem">Replace YOUR_EMAIL@example.com with your real email. Add your GitHub and LinkedIn URLs when ready.</p></div></section>
+</main>
+<footer><div class="wrap">© 2026 Stanley. Built with curiosity and a commitment to keep learning.</div></footer>
+</body></html>
